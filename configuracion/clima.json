@@ -1,0 +1,24 @@
+{
+  "url_base": "https://api.open-meteo.com/v1",
+  "endpoint": "/forecast",
+  "parametros": {
+    "forecast_days": 3,
+    "timezone": "America/Santo_Domingo"
+  },
+  "variables_horarias": [
+    "temperature_2m",
+    "precipitation",
+    "precipitation_probability",
+    "wind_speed_10m",
+    "wind_gusts_10m",
+    "relative_humidity_2m",
+    "weather_code"
+  ],
+  "ubicaciones": [
+    {"id": "santo_domingo", "nombre": "Santo Domingo", "latitude": 18.48, "longitude": -69.93},
+    {"id": "santiago", "nombre": "Santiago", "latitude": 19.45, "longitude": -70.69},
+    {"id": "puerto_plata", "nombre": "Puerto Plata", "latitude": 19.79, "longitude": -70.69},
+    {"id": "la_romana", "nombre": "La Romana", "latitude": 18.43, "longitude": -68.97},
+    {"id": "san_francisco_de_macoris", "nombre": "San Francisco de Macorís", "latitude": 19.30, "longitude": -70.25}
+  ]
+}
